@@ -1,0 +1,5 @@
+{
+  "name": "Hybrid Pay",
+  "description": "Smart Hybrid Payment System with Offline Sync",
+  "requestFramePermissions": ["camera", "geolocation"]
+}

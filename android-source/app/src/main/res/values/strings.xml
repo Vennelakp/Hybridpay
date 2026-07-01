@@ -1,0 +1,21 @@
+<resources>
+    <string name="app_name">Hybrid Pay</string>
+    <string name="login">Login</string>
+    <string name="signup">Sign Up</string>
+    <string name="create_account">Create Account</string>
+    <string name="welcome_back">Welcome Back</string>
+    <string name="email">Email</string>
+    <string name="password">Password</string>
+    <string name="full_name">Full Name</string>
+    <string name="phone_number">Phone Number</string>
+    <string name="pay_now">Pay Now</string>
+    <string name="merchant_name">Merchant Name</string>
+    <string name="amount">Amount (₹)</string>
+    <string name="total_balance">Total Balance</string>
+    <string name="scan_pay">Scan &amp; Pay</string>
+    <string name="send_money">Send Money</string>
+    <string name="offline_payment">Offline Payment</string>
+    <string name="history">History</string>
+    <string name="online">Online</string>
+    <string name="offline">Offline</string>
+</resources>
